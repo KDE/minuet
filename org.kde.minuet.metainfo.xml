@@ -59,6 +59,7 @@
   <summary xml:lang="sv">Programvara för musikutbildning</summary>
   <summary xml:lang="tr">Müzik eğitimi yazılımı</summary>
   <summary xml:lang="uk">Програмне забезпечення для навчання музики</summary>
+  <summary xml:lang="zh-CN">音乐教育软件</summary>
   <developer id="org.kde">
     <name>KDE</name>
     <url>https://kde.org</url>
@@ -83,6 +84,7 @@
     <p xml:lang="sv">Minuet är ett program för musikutbildning. Det innehåller ett antal gehörsövningar avseende tonhöjd, ackord, skalor med mera.</p>
     <p xml:lang="tr">Minuet, müzik eğitimi için bir uygulamadır. Aralıklar, akorlar, gamlar ve daha fazlasıyla ilgili bir dizi kulak eğitimi alıştırması içerir.</p>
     <p xml:lang="uk">Minuet — програма для навчання музиці. У ній передбачено набір вправ для розвитку слуху, зокрема вивчення інтервалів, акордів, гами тощо.</p>
+    <p xml:lang="zh-CN">Minuet 是一个用于音乐教育的应用程序。它提供了一套关于音程、和弦、音阶等的听力训练练习。</p>
   </description>
   <url type="homepage">https://minuet.kde.org</url>
   <url type="bugtracker">https://bugs.kde.org/enter_bug.cgi?product=minuet</url>
@@ -116,6 +118,7 @@
       <caption xml:lang="sv">Hitta riktade övningar för intervall, ackord, skalor och rytm.</caption>
       <caption xml:lang="tr">Aralıklar, akorlar, gamlar ve ritim için odaklanmış egzersizler bulun.</caption>
       <caption xml:lang="uk">Пошук фокусованих вправ з інтервалів, акордів, нотного запису та ритму.</caption>
+      <caption xml:lang="zh-CN">找出间隔、弦、缩放和节奏的焦点练习。</caption>
       <image>https://cdn.kde.org/screenshots/minuet/minuet-01-exercise-library.png</image>
     </screenshot>
     <screenshot environment="windows">
@@ -136,6 +139,7 @@
       <caption xml:lang="sv">Träna upp gehör genom att identifiera toner med återkoppling från klaviatur och notsystem.</caption>
       <caption xml:lang="tr">Klavye ve desta geri bildirimiyle notaları tanıyarak kulağınızı geliştirin.</caption>
       <caption xml:lang="uk">Розвивайте свій музичний слух, розпізнаючи ноти з візуальним підтвердженням на клавіатурі та нотному стані.</caption>
+      <caption xml:lang="zh-CN">通过键盘和五线谱反馈识别音符来训练你的耳朵。</caption>
       <image>https://cdn.kde.org/screenshots/minuet/minuet-02-melodic-interval.png</image>
     </screenshot>
     <screenshot environment="windows">
@@ -156,6 +160,7 @@
       <caption xml:lang="sv">Identifiera rytmmönster, inklusive pauser, i egen takt.</caption>
       <caption xml:lang="tr">Esler de dâhil olmak üzere ritim kalıplarını kendi hızınızda öğrenin.</caption>
       <caption xml:lang="uk">Розпізнавайте ритмічні малюнки, зокрема й паузи, у власному темпі.</caption>
+      <caption xml:lang="zh-CN">以您自己的速度识别节奏模式，包括休息模式。</caption>
       <image>https://cdn.kde.org/screenshots/minuet/minuet-03-rhythm-with-rests.png</image>
     </screenshot>
     <screenshot environment="windows">
@@ -175,6 +180,7 @@
       <caption xml:lang="sv">Sjung intervall och skalor med direkt återkoppling av tonhöjd och takt.</caption>
       <caption xml:lang="tr">Canlı ses ve zamanlama geri bildirimiyle aralıkları ve dizileri söyleyin.</caption>
       <caption xml:lang="uk">Співайте інтервали та гами з миттєвим зворотним зв’язком щодо висоти тону й ритму.</caption>
+      <caption xml:lang="zh-CN">用实时音高和节奏反馈演唱音程和音阶。</caption>
       <image>https://cdn.kde.org/screenshots/minuet/minuet-04-read-and-sing.png</image>
     </screenshot>
     <screenshot environment="windows">
@@ -195,6 +201,7 @@
       <caption xml:lang="sv">Klappa nedskrivna rytmer och se var varje taktslag hamnar.</caption>
       <caption xml:lang="tr">Yazılı ritimleri alkışlayarak çalın ve her bir vuruşun nereye denk geldiğini görün.</caption>
       <caption xml:lang="uk">Відтворіть плесканням записані ритми й подивіться, на які частки припадає кожен удар.</caption>
+      <caption xml:lang="zh-CN">拍打写下的节奏，看看每个拍点落在哪里。</caption>
       <image>https://cdn.kde.org/screenshots/minuet/minuet-05-read-and-clap.png</image>
     </screenshot>
     <screenshot environment="windows">
@@ -215,6 +222,7 @@
       <caption xml:lang="sv">Justera tempo, instrument, testlängd och mikrofonåterkoppling.</caption>
       <caption xml:lang="tr">Tempo, enstrümanlar, test uzunluğu ve mikrofon geri bildirimini ayarlayın.</caption>
       <caption xml:lang="uk">Скоригуйте темп, інструменти, тривалість тесту та зворотний зв'язок мікрофона.</caption>
+      <caption xml:lang="zh-CN">调整节奏、乐器、测试长度和麦克风反馈。</caption>
       <image>https://cdn.kde.org/screenshots/minuet/minuet-06-practice-settings.png</image>
     </screenshot>
   </screenshots>
